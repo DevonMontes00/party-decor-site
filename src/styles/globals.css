@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Global styles. Keep this file thin — most styling should happen
+  via Tailwind utility classes in your components. This file is for
+  truly global things: CSS resets, font-face declarations, and
+  base element styles that apply everywhere.
+*/
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-neutral-warmWhite text-gray-800 font-body;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
